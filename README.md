@@ -1,5 +1,5 @@
 # 📌 C # EĞİTİM KAMPI PROJELERİ
-##### Bu repo, Murat Yücedağ tarafından verilen eğitim olan C# Eğitim Kampı sürsince yaptığım C# program diline ilk adımlarımı sırasıyla aşağıdaki maddelerde görebilirsiniz. 
+##### Bu repo, Murat Yücedağ tarafından verilen eğitim olan C# Eğitim Kampı süresince yaptığım C# program diline ilk adımlarımı sırasıyla aşağıdaki maddelerde görebilirsiniz. 
 ---
 ### 🚩Proje 1 : Ekrana Yazdırma
 ##### Bu projede, konsola yazı yazdırmayı öğrendim.
